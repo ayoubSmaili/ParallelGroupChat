@@ -1,0 +1,232 @@
+/* ==========================================================================
+   MODERN SAGE-GREEN & WHITE DESKTOP THEME
+   ========================================================================== */
+
+.root-pane {
+    -fx-background-color: #7D987F;
+    -fx-font-family: "Segoe UI", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}
+
+/* --- LEFT SIDEBAR --- */
+.left-sidebar {
+    -fx-background-color: #7D987F;
+    -fx-border-color: rgba(0, 0, 0, 0.08);
+    -fx-border-width: 0 1 0 0;
+}
+
+.left-sage-header {
+    -fx-background-color: #7D987F;
+}
+
+.app-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 17px;
+}
+
+.online-pill {
+    -fx-background-color: rgba(255, 255, 255, 0.22);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10;
+    -fx-background-radius: 12;
+}
+
+.left-white-body {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 22 22 0 0;
+}
+
+.section-header {
+    -fx-text-fill: #8A948C;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.filter-pill {
+    -fx-background-color: #EEF2EE;
+    -fx-text-fill: #5A6B5C;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 14;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+}
+
+.filter-pill:selected {
+    -fx-background-color: #7D987F;
+    -fx-text-fill: #FFFFFF;
+}
+
+.conv-card {
+    -fx-background-color: #F7F9F7;
+    -fx-background-radius: 14;
+    -fx-cursor: hand;
+}
+
+.conv-card:hover {
+    -fx-background-color: #EBF1EC;
+}
+
+.conv-card-active {
+    -fx-background-color: #E1ECE2;
+    -fx-border-color: #7D987F;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-cursor: hand;
+}
+
+/* --- RIGHT CHAT STAGE --- */
+.chat-stage {
+    -fx-background-color: #849E86;
+}
+
+.chat-top-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: rgba(0, 0, 0, 0.06);
+    -fx-border-width: 0 0 1 0;
+}
+
+.header-title {
+    -fx-text-fill: #242E25;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+
+.header-status {
+    -fx-text-fill: #6E8770;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.sage-chat-scroll, .sage-chat-scroll > .viewport {
+    -fx-background-color: #849E86;
+}
+
+.transparent-scroll, .transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* --- MESSAGE BUBBLES --- */
+.bubble-incoming {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16 16 16 4;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 6, 0, 0, 2);
+}
+
+.bubble-outgoing {
+    -fx-background-color: #E6F0E7;
+    -fx-background-radius: 16 16 4 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 6, 0, 0, 2);
+}
+
+.bubble-sender {
+    -fx-text-fill: #5C7A5E;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+.bubble-text {
+    -fx-text-fill: #1F2620;
+    -fx-font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.bubble-time {
+    -fx-text-fill: #7F8C81;
+    -fx-font-size: 10px;
+}
+
+/* --- FLOATING DESKTOP EMOJI STRIP --- */
+.emoji-floating-strip, .emoji-floating-strip > .viewport {
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-radius: 22;
+}
+
+.emoji-floating-strip {
+    -fx-border-color: rgba(255, 255, 255, 0.75);
+    -fx-border-width: 1;
+    -fx-border-radius: 22;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.emoji-floating-strip .scroll-bar:horizontal {
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+    -fx-opacity: 0;
+}
+
+.emoji-strip-btn {
+    -fx-background-color: transparent;
+    -fx-font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+    -fx-font-size: 19px;
+    -fx-padding: 2 6;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.emoji-strip-btn:hover {
+    -fx-background-color: #DCE9DD;
+    -fx-scale-x: 1.15;
+    -fx-scale-y: 1.15;
+}
+
+/* --- BOTTOM PILL COMPOSER --- */
+.composer-wrapper {
+    -fx-background-color: #849E86;
+}
+
+.composer-pill {
+    -fx-background-color: #EBF1EC;
+    -fx-background-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 8, 0, 0, 2);
+}
+
+.pill-text-input {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1F2620;
+    -fx-prompt-text-fill: #7A897C;
+    -fx-font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.composer-icon-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4A634C;
+    -fx-font-size: 16px;
+    -fx-font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+    -fx-alignment: center;
+    -fx-content-display: text-only;
+    -fx-padding: 0;
+    -fx-background-radius: 17;
+    -fx-cursor: hand;
+}
+
+.composer-icon-btn:hover {
+    -fx-background-color: rgba(125, 152, 127, 0.22);
+}
+
+.pill-send-btn {
+    -fx-background-color: #7D987F;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 7 14;
+    -fx-background-radius: 18;
+    -fx-cursor: hand;
+}
+
+.pill-send-btn:hover {
+    -fx-background-color: #68826A;
+}
+
+/* --- DOCUMENT DOWNLOAD CARD --- */
+.file-card {
+    -fx-background-color: #F4F8F4;
+    -fx-border-color: #C8D7C9;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 8 12;
+}

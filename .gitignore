@@ -1,0 +1,22 @@
+# Compiled Maven output
+target/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment secrets
+.env
